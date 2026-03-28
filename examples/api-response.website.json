@@ -1,0 +1,29 @@
+{
+  "title": "Garlic Butter Pasta",
+  "titlu": "Garlic Butter Pasta",
+  "ingredients": [
+    "250 g pasta",
+    "4 cloves garlic",
+    "50 g butter"
+  ],
+  "ingrediente": [
+    "250 g pasta",
+    "4 cloves garlic",
+    "50 g butter"
+  ],
+  "steps": [
+    "Boil pasta in salted water.",
+    "Melt butter and saute garlic."
+  ],
+  "metadata": {
+    "sourceType": "website",
+    "sourceUrl": "https://example.com/garlic-butter-pasta",
+    "extractor": "schema-org",
+    "extractedAt": "2026-03-08T06:00:00.000Z"
+  },
+  "review": {
+    "status": "draft",
+    "confidence": "medium",
+    "lowConfidenceFields": []
+  }
+}

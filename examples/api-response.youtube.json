@@ -1,0 +1,29 @@
+{
+  "title": "One-Pan Tomato Eggs",
+  "titlu": "One-Pan Tomato Eggs",
+  "ingredients": [
+    "4 eggs",
+    "3 tomatoes",
+    "1 tbsp olive oil"
+  ],
+  "ingrediente": [
+    "4 eggs",
+    "3 tomatoes",
+    "1 tbsp olive oil"
+  ],
+  "steps": [
+    "Cook chopped tomatoes in oil.",
+    "Add eggs and cover until set."
+  ],
+  "metadata": {
+    "sourceType": "youtube",
+    "sourceUrl": "https://youtube.com/watch?v=demo",
+    "extractor": "youtube-transcript",
+    "extractedAt": "2026-03-08T06:05:00.000Z"
+  },
+  "review": {
+    "status": "reviewed",
+    "confidence": "medium",
+    "lowConfidenceFields": ["steps"]
+  }
+}
